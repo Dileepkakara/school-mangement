@@ -83,7 +83,7 @@ export function DashboardPage() {
   ]
 
   return (
-    <>
+    <div className="dashboard-page">
       <PageHeader title="School overview" description="Monitor academic performance, attendance, finance and operational activity." />
       <section className="kpi-grid" aria-label="Key metrics">
         {metrics.map(({ label, value, meta, icon: Icon }) => (
@@ -219,6 +219,6 @@ export function DashboardPage() {
           </div>
         </article>
       </section>
-    </>
+    </div>
   )
 }

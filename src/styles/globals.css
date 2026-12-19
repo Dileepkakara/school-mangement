@@ -155,6 +155,14 @@ h2, h3 { font-weight: 600; }
 .kpi-value { margin: 15px 0 6px; font-size: 30px; line-height: 1; font-weight: 700; letter-spacing: -.5px; }
 .kpi-meta { color: var(--muted); font-size: 12px; }
 .dashboard-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(300px, .65fr); gap: 18px; margin-bottom: 18px; }
+.dashboard-page,
+.dashboard-page .dashboard-grid,
+.dashboard-page .dashboard-grid > .card,
+.dashboard-page .card-body,
+.dashboard-page .chart-wrap,
+.dashboard-page .table-scroll { width: 100%; max-width: 100%; min-width: 0; box-sizing: border-box; }
+.dashboard-page .table-scroll { overflow-x: auto; overscroll-behavior-inline: contain; }
+.dashboard-page .recharts-responsive-container { max-width: 100%; }
 .chart-wrap { width: 100%; height: 270px; min-height: 270px; }
 .mini-list { display: flex; flex-direction: column; }
 .mini-item { display: flex; align-items: center; gap: 12px; padding: 13px 0; border-bottom: 1px solid #edf0f5; }
